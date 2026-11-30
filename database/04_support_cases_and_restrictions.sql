@@ -1,6 +1,5 @@
 -- Supabase Billing Support Simulation: seed data
--- PART 4: the support queue (opening messages and follow-up threads)
--- Load after parts 1-3.
+-- The support queue (opening messages and follow-up threads)
 SET search_path = billing_sim, public;
 
 -- Customer support requests covering billing disputes, payments, subscriptions and account questions.
