@@ -27,7 +27,7 @@ SET search_path = billing_sim, public; -- Tells PostgreSQL where to look first w
 -- USERS AND ORGANISATIONS
 -- ---------------------------------------------------------------------
 
-/* [SIM] Stores individual users who may submit support tickets or belong to one or more organisations.*/
+-- [SIM] Stores individual users who may submit support tickets or belong to one or more organisations.
 
 CREATE TABLE users (
   user_id       text        PRIMARY KEY,
