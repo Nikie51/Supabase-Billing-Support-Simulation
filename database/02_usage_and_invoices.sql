@@ -1,5 +1,5 @@
 -- Supabase Billing Support Simulation: seed data
--- All names, people, domains and numbers are fictional. Load schema.sql first, then the parts in order.
+-- All names, people, domains and numbers are fictional.
 -- Times are UTC. 'Now' in this simulation is 2026-11-09 12:00 UTC.
 SET search_path = billing_sim, public;
 
