@@ -28,8 +28,9 @@ This repository documents that work and the practical skills I am developing thr
 
 The simulation contains fictional records representing organisations, users, projects, subscriptions, usage, invoices, payments, billing events, and support tickets.
 
-The scenarios are informed by publicly available Supabase documentation and community discussions, including:
+The practice scenarios draw on publicly available Supabase resources, including product documentation, community discussions and GitHub issues. These sources provide product context and informed the development of the fictional billing scenarios and investigation questions.
 
+### Reference resources:
 - [Supabase Documentation](https://supabase.com/docs)
 - [Supabase Community Discussions](https://discord.com/invite/supabase)
 - [Supabase GitHub Issues](https://github.com/supabase/supabase/issues)
