@@ -1,6 +1,6 @@
 # Support queue (read-only copy)
 
-Twelve tickets in the order received. The same text is in the support_tickets and ticket_messages tables. Six need deep investigation and six are routine; they are not labelled.
+Twelve tickets in the order received. The same text is in the support_tickets and ticket_messages tables. Six need deep investigation and six are routine.
 
 ### TKT-7001: Cancelled my subscription, charged again, no refund - illegal in the EU
 
