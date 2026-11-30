@@ -18,7 +18,7 @@ I am responsible for reviewing and working through the generated material, under
 
 This repository documents that work and the practical skills I am developing through it. AI assistance is acknowledged as part of the project's development rather than presented as independent authorship of all its original components.
 
-## Technology
+## Tools Used to Build and Query the Simulation Database
 
 - PostgreSQL
 - SQL
