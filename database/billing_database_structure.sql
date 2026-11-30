@@ -20,8 +20,6 @@ This allows me to identify and investigate discrepancies between related records
 
 -- =====================================================================
 
--- DROP SCHEMA IF EXISTS billing_sim CASCADE; --CASCADE also deletes objects inside that schema and dependent objects.
-
 CREATE SCHEMA billing_sim;
 SET search_path = billing_sim, public; -- Tells PostgreSQL where to look first when the SQL refers to an object without specifying its schema. It checks billing_sim first, then public.
 
