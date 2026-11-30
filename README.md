@@ -35,7 +35,7 @@ The practice scenarios draw on publicly available Supabase resources, including 
 - [Supabase Community Discussions](https://discord.com/invite/supabase)
 - [Supabase GitHub Issues](https://github.com/supabase/supabase/issues)
 
-These resources provide context for the practice scenarios. The database structure, records, and investigation rules are an independent simulation. They are not a reproduction of Supabase's internal billing infrastructure or a verified account of its production workflows.
+The scenarios, database structure and investigation rules are independently designed for this simulation. They are not a reproduction of Supabase's internal billing infrastructure or a verified account of its production workflows.
 
 ## Project Structure
 
